@@ -1,7 +1,7 @@
 ### Addons:
 - Advanced Fishing BE:
-  - Fish
-  - Blazing Fishing Pole
+  - [Fish](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Advanced-Fishing#fish)
+  - [Blazing Fishing Pole](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Advanced-Fishing#blazing-fishing-pole)
 ***
 
 - Tartarean Mobs:
