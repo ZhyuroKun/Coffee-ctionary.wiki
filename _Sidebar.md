@@ -1,15 +1,14 @@
-### Guide:
-- TBA
-
 ### Addons:
 - Advanced Fishing BE:
   - Fish
   - Blazing Fishing Pole
+***
 
 - Tartarean Mobs:
   - Ranks
   - Abilities
   - Loots
+***
 
 - Azureculture
   - Fish
@@ -21,6 +20,7 @@
     - Worm Farm
     - Fish Trap
     - Fisherman Trades
+***
 
 - Better Weaponry:
   - Weapons
@@ -31,3 +31,4 @@
   - Miscellaneous:
     - Copper Equipment Tier
     - Dynamite
+***
