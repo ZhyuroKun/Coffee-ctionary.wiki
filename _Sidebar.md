@@ -1,11 +1,11 @@
-Advanced Fishing:
+### Advanced Fishing:
 - Fish
 
-Azureculture:
+### Azureculture:
 - Fish
 
-Tartarean Mobs:
+### Tartarean Mobs:
 - Bosses
 
-Better Weaponry:
+### the Better Weaponry:
 - Weapons
