@@ -1,1 +1,1 @@
-![](<img src="https://i.ibb.co.com/8dBbTtD/20240710-164724.png" alt="20240710-164724" border="0">)
+![](https://i.ibb.co.com/8dBbTtD/20240710-164724.png)
