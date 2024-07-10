@@ -1,3 +1,1 @@
-![image](https://github.com/ZhyuroKun/Bittersweet/assets/92282723/12e70406-9f8d-47c9-aca0-a53a61fb109d)
-
-Welcome to the Bittersweet wiki!
+![](<img src="https://i.ibb.co.com/8dBbTtD/20240710-164724.png" alt="20240710-164724" border="0">)
