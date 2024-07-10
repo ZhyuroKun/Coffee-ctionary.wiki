@@ -1,17 +1,29 @@
-### Advanced Fishing:
-- [Fish](https://mcpedl.com/advanced-fishing-be-addon/)
+### Guide:
+- TBA
 
+### Addons:
+- Advanced Fishing BE:
+ - Fish
+ - Blazing Fishing Pole
 
+- Tartarean Mobs:
+ - Ranks
+ - Abilities
+ - Loots
 
-### Azureculture:
-- Fish
+- Azureculture
+ - Fish
+ - Foods
+ - Miscellaneous
+ - Neptunium
+ - Tackle Box
+ - Fishing Rod Parts
+ - Worm Farm
+ - Fish Trap
+ - Fisherman Trades
 
-
-
-### Tartarean Mobs:
-- Bosses
-
-
-
-### the Better Weaponry:
-- Weapons
+- Better Weaponry:
+ - Weapons
+ - Enchantments
+ - Potions
+ - Miscellaneous
