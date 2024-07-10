@@ -3,27 +3,31 @@
 
 ### Addons:
 - Advanced Fishing BE:
- - Fish
- - Blazing Fishing Pole
+  - Fish
+  - Blazing Fishing Pole
 
 - Tartarean Mobs:
- - Ranks
- - Abilities
- - Loots
+  - Ranks
+  - Abilities
+  - Loots
 
 - Azureculture
- - Fish
- - Foods
- - Miscellaneous
- - Neptunium
- - Tackle Box
- - Fishing Rod Parts
- - Worm Farm
- - Fish Trap
- - Fisherman Trades
+  - Fish
+  - Foods
+  - Neptunium
+  - Tackle Box
+    - Fishing Rod Parts
+  - Miscellaneous:
+    - Worm Farm
+    - Fish Trap
+    - Fisherman Trades
 
 - Better Weaponry:
- - Weapons
- - Enchantments
- - Potions
- - Miscellaneous
+  - Weapons
+  - Enchantments:
+    - Enchantment Books
+    - Cube O' Enchanting
+  - Potions
+  - Miscellaneous:
+    - Copper Equipment Tier
+    - Dynamite
