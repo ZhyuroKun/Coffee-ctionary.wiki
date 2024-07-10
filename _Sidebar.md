@@ -1,5 +1,5 @@
 ### Advanced Fishing:
-- Fish
+- [Fish](https://mcpedl.com/advanced-fishing-be-addon/)
 
 ### Azureculture:
 - Fish
