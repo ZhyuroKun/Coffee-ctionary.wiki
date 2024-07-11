@@ -117,37 +117,42 @@ And it's **unburnable** like netherite equipment
 ### Resourceful Fish:
 Most fish added by this addon can be crafted into resources _which is the base idea of this addon_
 
-| Fish | Resource | Amount |
-| ------------- | ------------- | ------------- |
-| Squid | Ink Sac | 5 |
-| Explosive Crucian | Gunpowder | 3 |
-| Sandy Bass | Sand | 1 |
-| Sunfish | Gold Nugget | 2 |
-| Snowy Walleye | Snowball | 4 |
-| Frost Minnow | Packed Ice | 1 |
-| Glacier Anchovy | Blue Ice | 1 |
-| Abyssal Lurker | Prismarine Shard | 4 |
-| Angler Fish | Prismarine Crystals | 2 |
-| Crystal Mullet | Lapis Lazuli | 5 |
-| Charged Bullhead | Redstone Dust | 5 |
-| Ruffe | Clay Ball | 4 |
-| Swamp Plaice | Waterlily | 1 |
-| Brown Shroomfin | Brown Mushroom | 5 |
-| Red Shroomfin | Red Mushroom | 5 |
-| Ender Shad | End Stone | 1 |
-| Pearl Sardine | Ender Pearl | 1 |
-| Chorus Koi | Chorus Fruit | 1 |
-| Obsidian Bream | Obsidian | 1 |
-| Nether Sturgeon | Netherrack | 1 |
-| Magma Jellyfish | Magma Cream | 1 |
-| Magma Jellyfish + Bucket | Lava Bucket | 1 |
-| Withered Crucian | Soul Sand | 1 |
-| Quartz Chub | Quartz | 4 |
-| Fungi Catfish | Nether Wart | 2 |
-| Flarefin Koi | Glowstone Dust | 2 |
-| Blaze Pike | Blaze Rod | 1 |
-| Bonefish | Bone | 4 |
-| Green Jellyfish | Slime Ball | 1 |
+<details>
+<summary>[Expand]</summary>
+
+| Fish Name | Fish Amount | Resource Name | Resource Amount |
+| ------------- | ------------- | ------------- | ------------- |
+| Squid | 1 | Ink Sac | 5 |
+| Explosive Crucian | 1 | Gunpowder | 3 |
+| Sponge Eater | 4 | Sponge | 1 |
+| Sandy Bass | 1 | Sand | 1 |
+| Sunfish | 1 | Gold Nugget | 2 |
+| Snowy Walleye | 1 | Snowball | 4 |
+| Frost Minnow | 1 | Packed Ice | 1 |
+| Glacier Anchovy | 1 | Blue Ice | 1 |
+| Abyssal Lurker | 1 | Prismarine Shard | 4 |
+| Angler Fish | 1 | Prismarine Crystals | 2 |
+| Crystal Mullet | 1 | Lapis Lazuli | 5 |
+| Charged Bullhead | 1 | Redstone Dust | 5 |
+| Ruffe | 1 | Clay Ball | 4 |
+| Swamp Plaice | 1 | Waterlily | 1 |
+| Brown Shroomfin | 1 | Brown Mushroom | 5 |
+| Red Shroomfin | 1 | Red Mushroom | 5 |
+| Ender Shad | 1 | End Stone | 1 |
+| Pearl Sardine | 1 | Ender Pearl | 1 |
+| Chorus Koi | 1 | Chorus Fruit | 1 |
+| Obsidian Bream | 1 | Obsidian | 1 |
+| Nether Sturgeon | 1 | Netherrack | 1 |
+| Magma Jellyfish | 1 | Magma Cream | 1 |
+| Magma Jellyfish + Bucket || Lava Bucket | 1 |
+| Withered Crucian | 1 | Soul Sand | 1 |
+| Quartz Chub | 1 | Quartz | 4 |
+| Fungi Catfish | 1 | Nether Wart | 2 |
+| Flarefin Koi | 1 | Glowstone Dust | 2 |
+| Blaze Pike | 1 | Blaze Rod | 1 |
+| Bonefish | 1 | Bone | 4 |
+| Green Jellyfish | 1 | Slime Ball | 1 |
+</details>
 
 .
 
@@ -166,4 +171,4 @@ And there are 2 fish that are _beneficial_ when consumed:
 .
 
 ### Unburnable Nether Fish:
-Nether fish are **unburnable** like blazing fishing pole & netherite equipments
+[Nether fish](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Advanced-Fishing#the-nether-dimension-requires-blazing-fishing-pole) are **unburnable** like [blazing fishing pole](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Advanced-Fishing#blazing-fishing-pole) & netherite equipments
