@@ -16,8 +16,9 @@
     - [Statistics](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Tartarean-Mobs#statistics)
     - [Loots](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Tartarean-Mobs#loots)
   - [Abilities](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Tartarean-Mobs#abilities)
-  - [Miscellaneous Informations](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Tartarean-Mobs#miscellaneous-informations)
-  - [Additional Features](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Tartarean-Mobs#additional-features)
+  - Others:
+    - [Miscellaneous Informations](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Tartarean-Mobs#miscellaneous-informations)
+    - [Additional Features](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Tartarean-Mobs#additional-features)
 ***
 
 - Azureculture
