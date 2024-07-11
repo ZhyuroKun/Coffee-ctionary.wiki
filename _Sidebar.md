@@ -2,20 +2,27 @@
 - Advanced Fishing BE:
   - [Fish](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Advanced-Fishing#fish)
   - [Blazing Fishing Pole](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Advanced-Fishing#blazing-fishing-pole)
-  - [Miscellaneous Informations](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Advanced-Fishing#miscellaneous-informations)
+  - Miscellaneous Informations:
+    - [Resourseful Fish](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Advanced-Fishing#resourceful-fish)
+    - [Cooking Fish](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Advanced-Fishing#cooking-fish)
+    - [Consuming Fish](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Advanced-Fishing#consuming-fish)
+    - [Unburnable Fish](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Advanced-Fishing#unburnable-nether-fish)
 ***
 
 - Tartarean Mobs:
-  - Ranks
-  - Abilities
-  - Loots
+  - [Tartareanable Mobs](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Tartarean-Mobs#tartareanable-mobs)
+  - Ranks:
+    - [Identifiers](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Tartarean-Mobs#identifiers)
+    - [Statistics](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Tartarean-Mobs#statistics)
+    - [Loots](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Tartarean-Mobs#loots)
+  - [Abilities](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Tartarean-Mobs#abilities)
 ***
 
 - Azureculture
   - Fish
   - Foods
   - Neptunium
-  - Tackle Box
+  - Tackle Box:
     - Fishing Rod Parts
   - Miscellaneous:
     - Worm Farm
