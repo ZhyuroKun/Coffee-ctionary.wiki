@@ -78,7 +78,7 @@ Tartarean's statistics when compared to non-tartarean's statistics
 </details>
 
 **Note:**
-- **The enchantment quality of the enchanted equipment & enchanted book** is `based on the tartarean rank level`, meaning the higher the tartarean rank the better the enchantment quality
+- **The enchantment quality** of the enchanted equipment & enchanted book is `based on the tartarean rank level`, meaning the higher the tartarean rank the better the enchantment quality
 ***
 
 ### Abilities:
