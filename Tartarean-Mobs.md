@@ -113,14 +113,10 @@ These are the abilities that tartarean has when they spawns
 - **Tartarean abilities** are granted to tartareanable mobs `based on their attack type (melee or ranged or magic)`, so tartareanable mobs can't have the tartarean abilities that other tartareanable mobs that has different attack type can have. And there are `universal` tartarean abilities that every tartareanable mobs can have regardless their attack type
 ***
 
-.
-
 ### Miscellaneous Informations:
 - Tartarean is **immune to fire & lava**
 - Tartarean's despawn range is `2x` the non-tartarean's despawn range
 ***
-
-.
 
 ### Additional Features:
 - Zombie/Husk can spawn holding Sword/Axe/Pickaxe/Shovel/Hoe
