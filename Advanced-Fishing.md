@@ -76,7 +76,7 @@ These are the fish added by the addon along with their biomes/coordinates & chan
 
 .
 
-### The Nether Dimension: (Requires Blazing Fishing Pole)
+### The Nether Dimension: (Requires [Blazing Fishing Pole](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Advanced-Fishing#blazing-fishing-pole))
 - **60%** Obsidian Bream
 - **60%** Nether Sturgeon
 - **24%** Magma Jellyfish
