@@ -115,3 +115,13 @@ These are the abilities that tartarean has when they spawns
 
 .
 
+### Miscellaneous Informations:
+- Tartarean is **immune to fire & lava**
+- Tartarean's despawn range is `2x` the non-tartarean's despawn range
+***
+
+.
+
+### Additional Features:
+- Zombie/Husk can spawn holding Sword/Axe/Pickaxe/Shovel/Hoe
+- Piglin can spawn holding Sword/Pickaxe/Shovel/Hoe
