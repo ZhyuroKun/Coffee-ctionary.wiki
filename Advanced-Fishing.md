@@ -158,7 +158,7 @@ Most fish added by this addon can be crafted into resources _which is the base i
 .
 
 ### Cooking Fish:
-Most fish added by this addon can be cooked into either cooked cod or salmon (this addon is a port of it's java mod, so i preserves this feature accurate to the java mod)
+Most fish added by this addon can be cooked into either cooked cod or salmon (_this addon is a port of it's java mod, so i preserves this feature accurate to the java mod_)
 
 <details>
 <summary>[Expand]</summary>
