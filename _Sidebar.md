@@ -3,7 +3,7 @@
   - [Fish](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Advanced-Fishing#fish)
   - [Blazing Fishing Pole](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Advanced-Fishing#blazing-fishing-pole)
   - Miscellaneous Informations:
-    - [Resourseful Fish](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Advanced-Fishing#resourceful-fish)
+    - [Resourceful Fish](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Advanced-Fishing#resourceful-fish)
     - [Cooking Fish](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Advanced-Fishing#cooking-fish)
     - [Consuming Fish](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Advanced-Fishing#consuming-fish)
     - [Unburnable Fish](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Advanced-Fishing#unburnable-nether-fish)
