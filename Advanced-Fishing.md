@@ -1,7 +1,7 @@
 ![image](https://github.com/ZhyuroKun/Coffee-ctionary/assets/92282723/a57015a7-4765-4e50-9fa3-5c69a2a3107e)
 
 ## Fish:
-These are the fish added by the addon along with their biomes/coordinates & chances
+These are the fish added by the addon along with their `biomes/coordinates & chances`
 
 .
 
@@ -100,8 +100,8 @@ These are the fish added by the addon along with their biomes/coordinates & chan
 
 ![image](https://github.com/ZhyuroKun/Coffee-ctionary/assets/92282723/500ae1cf-2c7b-4c9a-8759-ed85f9ea8b0d)
 ## Blazing Fishing Pole
-It's a fishing rod that used for fishing fish from lava. But it can only be used in the nether dimension
+It's a fishing rod that **used for fishing fish from lava**. But it `can only be used in the nether dimension`
 
-It has 570 durability points and repairable with blaze rod or itself
+It has **570** durability points and `repairable with blaze rod or itself`
 
-It's **uncraftable**, so it can only be found inside ruined portal, nether fortress & bastion remnant
+It's **uncraftable**, so it `can only be found inside ruined portal, nether fortress & bastion remnant`
