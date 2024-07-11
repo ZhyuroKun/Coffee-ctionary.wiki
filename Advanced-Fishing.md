@@ -11,20 +11,20 @@ These are the fish added by the addon along with their **biomes/coordinates & ch
 - **24%** Squid
 - **13%** Catfish
 - **13%** Pike
-- **2%** Explosive Crucian
+- **2%** Nitric Crucian
 - **1%** Magikarp
 
 .
 
 ### Ocean & Beach:
 - **24%** Angelfish
-- **13%** Jellyfish
-- **2%** Sponge Eater
+- **13%** Bluebottle Jellyfish
+- **2%** Bluehead Porifcian
 
 .
 
 ### Desert, Savanna, Mesa:
-- **24%** Sandy Bass
+- **24%** Barred Sand Bass
 - **13%** Golden Koi
 - **2%** Sunfish
 
@@ -39,14 +39,14 @@ These are the fish added by the addon along with their **biomes/coordinates & ch
 
 ### Deep Ocean:
 - **2%** Abyssal Lurker
-- **1%** Angler Fish
+- **1%** Prismatic Angler
 
 .
 
 ### Cave/Underground:
 - **Y: <50** Specular Snapper
-- **Y: <40** Cave Trout
-- **Y: <25** Crystal Mullet
+- **Y: <40** Carbonic Trout
+- **Y: <25** Lazulicanth
 - **Y: <25** Charged Bullhead
 
 .
@@ -54,16 +54,17 @@ These are the fish added by the addon along with their **biomes/coordinates & ch
 ### Jungle:
 - **24%** Piranha
 - **13%** Sparkling Eel
-- **2%** Mandarinfish
+- **2%** Mandarin Dragonet
 
 .
 
 ### Swamp:
 - **24%** Ruffe
-- **24%** Green Jellyfish
+- **24%** Mud Tuna
+- **24%** Fluorescent Jellyfish
 - **13%** Bonefish
-- **24%** Spookyfin
-- **2%** Swamp Plaice
+- **24%** Phantasmal Tetra
+- **2%** Green-Finned Plaice
 - **24%** Cursed Koi
 - New Loots:
   - **24%** Spider Eye
@@ -73,28 +74,28 @@ These are the fish added by the addon along with their **biomes/coordinates & ch
 .
 
 ### Mooshroom Island:
-- **13%** Brown
-- **13%** Red Shroomfin
+- **13%** Brown Fungalfin
+- **13%** Red Fungalfin
 
 .
 
 ### The Nether Dimension: (Requires [Blazing Fishing Pole](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Advanced-Fishing#blazing-fishing-pole))
-- **60%** Obsidian Bream
-- **60%** Nether Sturgeon
-- **24%** Magma Jellyfish
+- **60%** Midnight Bream
+- **60%** Wrackke
+- **24%** Magmatic Jellyfish
 - **24%** Withered Crucian
-- **13%** Quartz Chub
-- **13%** Fungi Catfish
+- **13%** Quartzander
+- **13%** Warthead
 - **2%** Flarefin Koi
-- **2%** Blaze Pike
+- **2%** Blaze Cichild
 - New Loots:
   - **13%** Wither Skeleton Skull
 
 .
 
 ### The End Dimension:
-- **24%** Ender Shad
-- **13%** Pearl Sardine
+- **24%** Ender Synanceia
+- **13%** Pearlfish
 - **2%** Chorus Koi
 </details>
 
@@ -123,41 +124,89 @@ Most fish added by this addon can be crafted into resources _which is the base i
 | Fish Name | Fish Amount | Resource Name | Resource Amount |
 | ------------- | ------------- | ------------- | ------------- |
 | Squid | 1 | Ink Sac | 5 |
-| Explosive Crucian | 1 | Gunpowder | 3 |
-| Sponge Eater | 4 | Sponge | 1 |
-| Sandy Bass | 1 | Sand | 1 |
+| Nitric Crucian | 1 | Gunpowder | 3 |
+| Bluehead Porifcian | 4 | Sponge | 1 |
+| Barred Sand Bass | 1 | Sand | 1 |
 | Sunfish | 1 | Gold Nugget | 2 |
 | Snowy Walleye | 1 | Snowball | 4 |
 | Frost Minnow | 1 | Packed Ice | 1 |
 | Glacier Anchovy | 1 | Blue Ice | 1 |
 | Abyssal Lurker | 1 | Prismarine Shard | 4 |
-| Angler Fish | 1 | Prismarine Crystals | 2 |
-| Crystal Mullet | 1 | Lapis Lazuli | 5 |
+| Prismatic Angler | 1 | Prismarine Crystals | 2 |
+| Lazulicanth | 1 | Lapis Lazuli | 5 |
 | Charged Bullhead | 1 | Redstone Dust | 5 |
-| Ruffe | 1 | Clay Ball | 4 |
-| Swamp Plaice | 1 | Waterlily | 1 |
-| Brown Shroomfin | 1 | Brown Mushroom | 5 |
-| Red Shroomfin | 1 | Red Mushroom | 5 |
-| Ender Shad | 1 | End Stone | 1 |
-| Pearl Sardine | 1 | Ender Pearl | 1 |
+| Mud Tuna | 1 | Clay Ball | 4 |
+| Green-Finned Plaice | 1 | Waterlily | 1 |
+| Brown Fungalfin | 1 | Brown Mushroom | 5 |
+| Red Fungalfin | 1 | Red Mushroom | 5 |
+| Ender Synanceia | 1 | End Stone | 1 |
+| Pearlfish | 1 | Ender Pearl | 1 |
 | Chorus Koi | 1 | Chorus Fruit | 1 |
-| Obsidian Bream | 1 | Obsidian | 1 |
-| Nether Sturgeon | 1 | Netherrack | 1 |
-| Magma Jellyfish | 1 | Magma Cream | 1 |
-| Magma Jellyfish + Bucket || Lava Bucket | 1 |
+| Midnight Bream | 1 | Obsidian | 1 |
+| Wrackke | 1 | Netherrack | 1 |
+| Magmatic Jellyfish | 1 | Magma Cream | 1 |
+| Magmatic Jellyfish + Bucket || Lava Bucket | 1 |
 | Withered Crucian | 1 | Soul Sand | 1 |
-| Quartz Chub | 1 | Quartz | 4 |
-| Fungi Catfish | 1 | Nether Wart | 2 |
+| Quartzander | 1 | Quartz | 4 |
+| Warthead | 1 | Nether Wart | 2 |
 | Flarefin Koi | 1 | Glowstone Dust | 2 |
-| Blaze Pike | 1 | Blaze Rod | 1 |
+| Blaze Cichild | 1 | Blaze Rod | 1 |
 | Bonefish | 1 | Bone | 4 |
-| Green Jellyfish | 1 | Slime Ball | 1 |
+| Fluorescent Jellyfish | 1 | Slime Ball | 1 |
 </details>
 
 .
 
 ### Cooking Fish:
-Most fish added by this addon can be cooked into either cooked cod or salmon (this addon is a port of it's java mod, so i left this feature accurate with the java mod)
+Most fish added by this addon can be cooked into either cooked cod or salmon (this addon is a port of it's java mod, so i preserves this feature accurate to the java mod)
+
+<details>
+<summary>[Expand]</summary>
+
+| Raw Fish Name | Cooked Fish Name | Cooked Fish Amount |
+| ------------- | ------------- | ------------- |
+| Abyssal Lurker | Cooked Cod | 1 |
+| Angelfish | Cooked Cod | 1 |
+| Prismatic Angler | Cooked Salmon | 3 |
+| Blaze Cichild | Cooked Salmon | 2 |
+| Brown Fungalfin | Cooked Cod | 1 |
+| Catfish | Cooked Salmon | 3 |
+| Carbonic Trout | Cooked Salmon | 1 |
+| Charged Bullhead | Cooked Cod | 1 |
+| Chorus Koi | Cooked Salmon | 1 |
+| Lazulicanth | Cooked Cod | 1 |
+| Cursed Koi | Cooked Cod | 1 |
+| Ender Synanceia | Cooked Cod | 1 |
+| Nitric Crucian | Cooked Cod | 1 |
+| Flarefin Koi | Cooked Salmon | 1 |
+| Frost Minnow | Cooked Salmon | 1 |
+| Warthead | Cooked Cod | 1 |
+| Glacier Anchovy | Cooked Cod | 1 |
+| Golden Koi | Cooked Salmon | 1 |
+| Fluorescent Jellyfish | Cooked Cod | 1 |
+| Bluebottle Jellyfish | Cooked Cod | 1 |
+| Magmatic Jellyfish | Cooked Cod | 1 |
+| Mandarin Dragonet | Cooked Salmon | 2 |
+| Mud Tuna | Cooked Salmon | 1 |
+| Wrackke | Cooked Cod | 1 |
+| Midnight Bream | Cooked Cod | 1 |
+| Pearlfish | Cooked Salmon | 1 |
+| Pike | Cooked Cod | 3 |
+| Piranha | Cooked Salmon | 1 |
+| Quartzander | Cooked Cod | 1 |
+| Red Fungalfin | Cooked Cod | 1 |
+| Ruffe | Cooked Salmon | 1 |
+| Barred Sand Bass | Cooked Cod | 1 |
+| Snowy Walleye | Cooked Cod | 1 |
+| Sparkling Eel | Cooked Salmon | 1 |
+| Specular Snapper | Cooked Salmon | 1 |
+| Bluehead Porifcian | Cooked Cod | 1 |
+| Phantasmal Tetra | Cooked Cod | 1 |
+| Squid | Cooked Cod | 1 |
+| Sunfish | Cooked Salmon | 2 |
+| Green-Finned Plaice | Cooked Cod | 1 |
+| Withered Crucian | Cooked Cod | 1 |
+</details>
 
 .
 
