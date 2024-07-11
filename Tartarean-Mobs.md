@@ -8,6 +8,7 @@ These are the hostile mobs inside the game that has chances to spawn as tartarea
 - Enderman
 - Husk
 - Stray
+- Bogged
 ***
 
 ## Ranks:
