@@ -1,7 +1,7 @@
 ![image](https://github.com/ZhyuroKun/Coffee-ctionary/assets/92282723/a57015a7-4765-4e50-9fa3-5c69a2a3107e)
 
 ## Fish:
-These are the fish added by the addon along with their `biomes/coordinates & chances`
+These are the fish added by the addon along with their **biomes/coordinates & chances**
 
 .
 
