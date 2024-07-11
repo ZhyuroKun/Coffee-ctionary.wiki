@@ -117,48 +117,53 @@ And it's **unburnable** like netherite equipment
 ### Resourceful Fish:
 Most fish added by this addon can be crafted into resources _which is the base idea of this addon_
 
-| Fish  | Resource |
-| ------------- | ------------- |
-| Squid  | 5 Ink Sac |
-| Explosive Crucian | 3 Gunpowder |
-| Sandy Bass  | Sand |
-| Sunfish  | 2 Gold Nugget |
-| Snowy Walleye  | 4 Snowball |
-| Frost Minnow  | Packed Ice |
-| Glacier Anchovy  | Blue Ice |
-| Abyssal Lurker | 4 Prismarine Shard |
-| Angler Fish  | 2 Prismarine Crystals |
-| Crystal Mullet  | 5 Lapis Lazuli |
-| Charged Bullhead  | 5 Redstone Dust |
-| Ruffe  | 4 Clay Ball |
-| Swamp Plaice  | Waterlily |
-| Brown Shroomfin  | 5 Brown Mushroom |
-| Red Shroomfin  | 5 Red Mushroom |
-| Ender Shad  | End Stone |
-| Pearl Sardine  | Ender Pearl |
-| Chorus Koi  | Chorus Fruit |
-| Obsidian Bream  | Obsidian |
-| Nether Sturgeon  | Netherrack |
-| Magma Jellyfish  | Magma Cream |
-| Magma Jellyfish + Bucket  | Lava Bucket |
-| Withered Crucian  | Soul Sand |
-| Quartz Chub  | 4 Quartz |
-| Fungi Catfish  | 2 Nether Wart |
-| Flarefin Koi  | 2 Glowstone Dust|
-| Blaze Pike  | Blaze Rod |
-| Bonefish  | 4 Bone |
-| Green Jellyfish  | Slime Ball |
+| Fish | Resource | Amount |
+| ------------- | ------------- | ------------- |
+| Squid | Ink Sac | 5 |
+| Explosive Crucian | Gunpowder | 3 |
+| Sandy Bass | Sand | 1 |
+| Sunfish | Gold Nugget | 2 |
+| Snowy Walleye | Snowball | 4 |
+| Frost Minnow | Packed Ice | 1 |
+| Glacier Anchovy | Blue Ice | 1 |
+| Abyssal Lurker | Prismarine Shard | 4 |
+| Angler Fish | Prismarine Crystals | 2 |
+| Crystal Mullet | Lapis Lazuli | 5 |
+| Charged Bullhead | Redstone Dust | 5 |
+| Ruffe | Clay Ball | 4 |
+| Swamp Plaice | Waterlily | 1 |
+| Brown Shroomfin | Brown Mushroom | 5 |
+| Red Shroomfin | Red Mushroom | 5 |
+| Ender Shad | End Stone | 1 |
+| Pearl Sardine | Ender Pearl | 1 |
+| Chorus Koi | Chorus Fruit | 1 |
+| Obsidian Bream | Obsidian | 1 |
+| Nether Sturgeon | Netherrack | 1 |
+| Magma Jellyfish | Magma Cream | 1 |
+| Magma Jellyfish + Bucket | Lava Bucket | 1 |
+| Withered Crucian | Soul Sand | 1 |
+| Quartz Chub | Quartz | 4 |
+| Fungi Catfish | Nether Wart | 2 |
+| Flarefin Koi | Glowstone Dust | 2 |
+| Blaze Pike | Blaze Rod | 1 |
+| Bonefish | Bone | 4 |
+| Green Jellyfish | Slime Ball | 1 |
 
 .
 
-### Cook Fish:
+### Cooking Fish:
 Most fish added by this addon can be cooked into either cooked cod or salmon (this addon is a port of it's java mod, so i left this feature accurate with the java mod)
 
 .
 
-### Eat Fish:
+### Consuming Fish:
 Most _raw_ fish added by this addon are edible and aren't poisonous when consumed. But **some** are _poisonous_ when consumed
 
 And there are 2 fish that are _beneficial_ when consumed:
 - Cave Trout grants Resistance I 0:10
 - Mandarinfish restores 4 hearts
+
+.
+
+### Unburnable Nether Fish:
+Nether fish are **unburnable** like blazing fishing pole & netherite equipments
