@@ -1,9 +1,11 @@
 ![image](https://github.com/ZhyuroKun/Coffee-ctionary/assets/92282723/a57015a7-4765-4e50-9fa3-5c69a2a3107e)
 
 ## Fish:
+
 These are the fish added by the addon along with their **biomes/coordinates & chances**
 
-.
+<details>
+<summary>[Expand]</summary>
 
 ### Anywhere:
 - **24%** Squid
@@ -94,14 +96,45 @@ These are the fish added by the addon along with their **biomes/coordinates & ch
 - **24%** Ender Shad
 - **13%** Pearl Sardine
 - **2%** Chorus Koi
+</details>
+
 ***
 
 .
 
 ![image](https://github.com/ZhyuroKun/Coffee-ctionary/assets/92282723/500ae1cf-2c7b-4c9a-8759-ed85f9ea8b0d)
-## Blazing Fishing Pole
+## Blazing Fishing Pole:
 It's a fishing rod that **used for fishing fish from lava**. But it `can only be used in the nether dimension`
 
 It has **570** durability points and `repairable with blaze rod or itself`
 
 It's **uncraftable**, so it `can only be found inside ruined portal, nether fortress & bastion remnant`
+
+And it's **unburnable** like netherite equipment
+***
+
+.
+
+## Miscellaneous Informations:
+
+### Resourceful Fish:
+Most fish added by this addon can be crafted into resources _which is the base idea of this addon_
+
+| Fish  | Resource |
+| ------------- | ------------- |
+| Squid  | Ink Sac  |
+| Explosive Crucian  | Gunpowder  |
+
+.
+
+### Cook Fish:
+Most fish added by this addon can be cooked into either cooked cod or salmon (this addon is a port of it's java mod, so i left this feature accurate with the java mod)
+
+.
+
+### Eat Fish:
+Most _raw_ fish added by this addon are edible and aren't poisonous when consumed. But **some** are _poisonous_ when consumed
+
+And there are 2 fish that are _beneficial_ when consumed:
+- Cave Trout that grants Resistance I 0:10
+- Mandarinfish that grants Instant Health II
