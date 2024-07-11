@@ -1,30 +1,45 @@
+![image](https://github.com/ZhyuroKun/Coffee-ctionary/assets/92282723/a57015a7-4765-4e50-9fa3-5c69a2a3107e)
+
 ## Fish:
-These are the fish added by the addon along with the biomes/coordinates where the fish can be fished
+These are the fish added by the addon along with their biomes/coordinates & chances
+
+.
 
 ### Anywhere:
 - **24%** Squid
 - **13%** Catfish
 - **13%** Pike
 - **2%** Explosive Crucian
+- **1%** Magikarp
+
+.
 
 ### Ocean & Beach:
 - **24%** Angelfish
 - **13%** Jellyfish
 - **2%** Sponge Eater
 
+.
+
 ### Desert, Savanna, Mesa:
 - **24%** Sandy Bass
 - **13%** Golden Koi
 - **2%** Sunfish
+
+.
 
 ### Snowy Biomes & Taiga:
 - **24%** Snowy Walleye
 - **13%** Frost Minnow
 - **2%** Glacier Anchovy
 
+.
+
 ### Deep Ocean:
 - **2%** Abyssal Lurker
 - **1%** Angler Fish
+
+.
 
 ### Cave/Underground:
 - **Y: <50** Specular Snapper
@@ -32,10 +47,14 @@ These are the fish added by the addon along with the biomes/coordinates where th
 - **Y: <25** Crystal Mullet
 - **Y: <25** Charged Bullhead
 
+.
+
 ### Jungle:
 - **24%** Piranha
 - **13%** Sparkling Eel
 - **2%** Mandarinfish
+
+.
 
 ### Swamp:
 - **24%** Ruffe
@@ -49,9 +68,27 @@ These are the fish added by the addon along with the biomes/coordinates where th
   - **24%** Zombie Head
   - **24%** Skeleton Skull
 
+.
+
 ### Mooshroom Island:
 - **13%** Brown
 - **13%** Red Shroomfin
+
+.
+
+### The Nether Dimension: (Requires Blazing Fishing Pole)
+- **60%** Obsidian Bream
+- **60%** Nether Sturgeon
+- **24%** Magma Jellyfish
+- **24%** Withered Crucian
+- **13%** Quartz Chub
+- **13%** Fungi Catfish
+- **2%** Flarefin Koi
+- **2%** Blaze Pike
+- New Loots:
+  - **13%** Wither Skeleton Skull
+
+.
 
 ### The End Dimension:
 - **24%** Ender Shad
@@ -59,5 +96,12 @@ These are the fish added by the addon along with the biomes/coordinates where th
 - **2%** Chorus Koi
 ***
 
+.
+
+![image](https://github.com/ZhyuroKun/Coffee-ctionary/assets/92282723/500ae1cf-2c7b-4c9a-8759-ed85f9ea8b0d)
 ## Blazing Fishing Pole
 It's a fishing rod that used for fishing fish from lava. But it can only be used in the nether dimension
+
+It has 570 durability points and repairable with blaze rod or itself
+
+It's **uncraftable**, so it can only be found inside ruined portal, nether fortress & bastion remnant
