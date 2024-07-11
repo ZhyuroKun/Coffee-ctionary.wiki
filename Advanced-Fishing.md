@@ -119,8 +119,35 @@ Most fish added by this addon can be crafted into resources _which is the base i
 
 | Fish  | Resource |
 | ------------- | ------------- |
-| Squid  | Ink Sac  |
-| Explosive Crucian  | Gunpowder  |
+| Squid  | 5 Ink Sac |
+| Explosive Crucian | 3 Gunpowder |
+| Sandy Bass  | Sand |
+| Sunfish  | 2 Gold Nugget |
+| Snowy Walleye  | 4 Snowball |
+| Frost Minnow  | Packed Ice |
+| Glacier Anchovy  | Blue Ice |
+| Abyssal Lurker | 4 Prismarine Shard |
+| Angler Fish  | 2 Prismarine Crystals |
+| Crystal Mullet  | 5 Lapis Lazuli |
+| Charged Bullhead  | 5 Redstone Dust |
+| Ruffe  | 4 Clay Ball |
+| Swamp Plaice  | Waterlily |
+| Brown Shroomfin  | 5 Brown Mushroom |
+| Red Shroomfin  | 5 Red Mushroom |
+| Ender Shad  | End Stone |
+| Pearl Sardine  | Ender Pearl |
+| Chorus Koi  | Chorus Fruit |
+| Obsidian Bream  | Obsidian |
+| Nether Sturgeon  | Netherrack |
+| Magma Jellyfish  | Magma Cream |
+| Magma Jellyfish + Bucket  | Lava Bucket |
+| Withered Crucian  | Soul Sand |
+| Quartz Chub  | 4 Quartz |
+| Fungi Catfish  | 2 Nether Wart |
+| Flarefin Koi  | 2 Glowstone Dust|
+| Blaze Pike  | Blaze Rod |
+| Bonefish  | 4 Bone |
+| Green Jellyfish  | Slime Ball |
 
 .
 
@@ -133,5 +160,5 @@ Most fish added by this addon can be cooked into either cooked cod or salmon (th
 Most _raw_ fish added by this addon are edible and aren't poisonous when consumed. But **some** are _poisonous_ when consumed
 
 And there are 2 fish that are _beneficial_ when consumed:
-- Cave Trout that grants Resistance I 0:10
-- Mandarinfish that grants Instant Health II
+- Cave Trout grants Resistance I 0:10
+- Mandarinfish restores 4 hearts
