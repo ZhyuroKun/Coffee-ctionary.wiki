@@ -1,6 +1,6 @@
 ![image](https://github.com/user-attachments/assets/b5bde47d-d021-446d-90a3-c6cec8fab90f)
 
-## Fish:
+## Fish (Item):
 These are the fish added by the addon along with their **biomes & chances** to be fished
 
 <details>
@@ -54,6 +54,48 @@ These are the fish added by the addon along with their **biomes & chances** to b
 ### Mooshroom Island:
 - **13%** Brown Shrooma
 - **13%** Red Shrooma
+
+</details>
+
+## Fish (Mob):
+The fish added by the addon also comes as mobs which will spawn in the respective biomes of their item version. **Example:**
+
+<img src="https://github.com/user-attachments/assets/f2fade65-0f7d-4582-ad86-14fb5921c1f4" width="116" height="84">
+
+.
+
+<img src="https://github.com/user-attachments/assets/b211ae32-3837-404a-ba19-cfb02a9df346" width="157" height="61">
+
+As shown on the picture above, the fish mobs can be `catched in bucket` & can be `crafted into decoration block called Fish Trophy`
+
+***
+
+## Foods:
+Foods for the fishermen!
+
+<details>
+<summary>[Expand]</summary>
+
+- **Fish Fillet:**
+Restores 1.5 hunger points when eaten
+
+**Recipe (Raw Fish Fillet):**
+<img src="https://github.com/user-attachments/assets/09cca5f2-f03a-418a-9870-4f8485cb08ff" width="130" height="146">
+
+**Notes:** `Any fish` can be used & Every fish has `different amount of fish fillets` that will be produced
+
+.
+
+- **Sushi:**
+Restores 4 hunger points when eaten
+
+**Recipe:**
+<img src="https://github.com/user-attachments/assets/86475ed4-e882-4e47-a20b-6b29f234cc49" width="130" height="146">
+
+- **Turtle Soup:**
+- **Whale Steak:**
+- **Whale Burger:**
+
 </details>
 
 ***
@@ -112,6 +154,12 @@ Precisely, fishing a block named **Neptune's Bounty**. When the block mined, it 
 - **Durability:** 975
 - **Ability:** Increases swimming speed
 
+**In-Game Preview:**
+
+<img src="https://github.com/user-attachments/assets/0195e6e1-4a54-48ff-bc02-e029a3ace4cd" width="176" height="218">
+
+.
+
 **Neptunium Sword:**
 
 <img src="https://github.com/user-attachments/assets/58ae935c-b007-425e-a5ab-beefbfa11a1c" width="120" height="120">
@@ -153,8 +201,133 @@ Precisely, fishing a block named **Neptune's Bounty**. When the block mined, it 
 </details>
 
 **Notes:**
-- These equipment are enchantable & repairable with Neptunium Ingot
-- Neptunium Armor has the same knockback resistance as Netherite Armor
-- Neptunium Armor are trimmable
+- These equipment are enchantable & repairable with **Neptunium Ingot**
+- Neptunium Armor are **trimmable** & has the same knockback resistance as Netherite Armor
 
 ***
+
+## Fishing Equipment:
+This addon adds details on fishing rod crafting by adding tackle box & fishing rod parts
+
+.
+
+### Tackle Box:
+<img src="https://github.com/user-attachments/assets/3910ae4f-2c89-4f09-b10f-4395a31c32d6" width="170" height="188">
+
+This block is a crafting table exclusively used for crafting the fishing rod components & combining them into a fishing rod
+
+**How to craft the block:**
+
+<img src="https://github.com/user-attachments/assets/96c47651-05ab-4024-b428-67d146b01d6c" width="130" height="146">
+
+Kelp can be as an alternative of Green Dye
+
+.
+
+### Fishing Rod Components:
+You will need each one of these to craft a fishing rod
+
+<details>
+<summary>[Expand]</summary>
+
+**Fishing Rod Template:**
+
+<img src="https://github.com/user-attachments/assets/6afa0d70-7ec2-432e-bc03-6a0da727b232" width="350" height="103">
+
+.
+
+**Bobber:**
+
+<img src="https://github.com/user-attachments/assets/dfe28ddb-65bd-4312-bdf6-d55b901562b8" width="130" height="146">
+
+.
+
+**Fishing Line:**
+
+<img src="https://github.com/user-attachments/assets/6a37d004-c248-4716-beee-b13ec2b0d8ec" width="130" height="146">
+
+.
+
+**Hooks:**
+
+The component that grants the fishing with ability
+
+- **Iron Hook:**
+<img src="https://github.com/user-attachments/assets/03da723c-a4ac-443d-bc3a-5b0136f880ff" width="130" height="146">
+
+**Ability**: No ability, just the base
+.
+
+- **Double Iron Hook:**
+<img src="https://github.com/user-attachments/assets/6a7f1106-faa5-45fb-86d4-c2000d01321f" width="130" height="146">
+
+**Ability**: Catches two items, instead of one
+
+- **Golden Hook:**
+<img src="https://github.com/user-attachments/assets/03354803-9efd-4af6-9cae-62a018a9d248" width="130" height="146">
+
+**Ability**: Increases the chance to get rarer or treasure items
+
+- **Redstone Hook:**
+<img src="https://github.com/user-attachments/assets/eec73812-a0ac-42f8-af68-6c58c92753cd" width="130" height="146">
+
+**Ability**: Fastens the duration to catch item
+
+- **Nether Star Hook:**
+
+<img src="https://github.com/user-attachments/assets/452998a8-f1ae-4ae4-a325-c7f8bd93d759" width="130" height="146">
+
+**Recipe**: Combine `Golden Hook with Nether Star`
+
+**Abilities**: Catches two items instead of one, Increases the chance to get rarer or treasure items & Fastens the duration to catch item
+
+**Note**: This hook can only be attached to **Neptunium Fishing Rod**
+
+</details>
+
+***
+
+## Miscellaneous:
+
+### Worm Farm:
+<img src="https://github.com/user-attachments/assets/da1fcb23-3e74-4cb4-81f8-78a9f57cd961" width="130" height="146">
+
+This block is used for **obtaining Worm**. `Fill the block with any fish till full then wait a moment and it will drop Worm`
+
+.
+
+### Fish Trap:
+
+This block is used for **fishing semi-automatically**
+
+This block comes with variants based on the materials used by the hooks added by the addon & it also **mimics the hook abilities**:
+
+<details>
+<summary>[Expand]</summary>
+
+- **Wooden Fish Trap:**
+<img src="https://github.com/user-attachments/assets/07284c57-1484-48b4-a3d7-df63774593dc" width="130" height="146">
+
+**Ability:** No ability, just the base
+
+- **Iron Fish Trap:**
+<img src="https://github.com/user-attachments/assets/07284c57-1484-48b4-a3d7-df63774593dc" width="130" height="146">
+
+**Ability:** Catches two items, instead of one item
+
+- **Golden Fish Trap:**
+<img src="https://github.com/user-attachments/assets/07284c57-1484-48b4-a3d7-df63774593dc" width="130" height="146">
+
+**Ability:** Increases the chance to catch rarer or treasure items
+
+- **Redstone Fish Trap:**
+<img src="https://github.com/user-attachments/assets/07284c57-1484-48b4-a3d7-df63774593dc" width="130" height="146">
+
+**Ability:** Fastens the duration to catch item
+
+</details>
+
+**How to use the Fish Trap:**
+1. Place the block in water that surround the block horizontally
+2. Interact the block with bait (Baits are Worm/Minnow/Leech)
+3. Wait for 17-25 seconds until the block catch item
