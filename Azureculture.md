@@ -75,26 +75,62 @@ Foods for the fishermen!
 
 <details>
 <summary>[Expand]</summary>
+.
 
-- **Fish Fillet:**
-Restores 1.5 hunger points when eaten
+◆ **Fish Fillet:**
+(Cooked) Restores 1.5 hunger points when eaten
 
-**Recipe (Raw Fish Fillet):**
-<img src="https://github.com/user-attachments/assets/09cca5f2-f03a-418a-9870-4f8485cb08ff" width="130" height="146">
+<img src="https://github.com/user-attachments/assets/4693a9fc-4d37-4d10-87e4-33aff72a8a17" width="111" height="103">
 
-**Notes:** `Any fish` can be used & Every fish has `different amount of fish fillets` that will be produced
+**How to get Raw Fish Fillet:**
+1. **Interact** the Cutting Board block with fish to place the fish onto the block
+2. **Interact** the block with Fillet Knife to slice the fish into `Raw Fish Fillet`
+
+**Notes:**
+- `Any fish` can be used
+- Every fish has `different amount of fish fillets` that will be produced
 
 .
 
-- **Sushi:**
+◆ **Sushi:**
 Restores 4 hunger points when eaten
 
 **Recipe:**
-<img src="https://github.com/user-attachments/assets/86475ed4-e882-4e47-a20b-6b29f234cc49" width="130" height="146">
 
-- **Turtle Soup:**
-- **Whale Steak:**
-- **Whale Burger:**
+<img src="https://github.com/user-attachments/assets/95cd8b95-0a22-4546-9ac6-1b9ea7b0ec50" width="130" height="77">
+
+.
+
+◆ **Turtle Soup:**
+Restores 8 hunger points when eaten
+
+**Recipe:**
+
+<img src="https://github.com/user-attachments/assets/c4e93489-13cb-4e34-b27a-6d6382255d51" width="350" height="156">
+
+**Notes:**
+- `Any turtles` can be used
+- `The buckect won't be consumed & will be returned` when completing the recipe
+
+.
+
+◆ **Whale Steak:**
+(Cooked) Restores 5 hunger bars when eaten
+
+<img src="https://github.com/user-attachments/assets/95b4360d-f501-4820-93f4-fc206c93de1b" width="125" height="115">
+
+**How to get Raw Whale Steak:**
+1. **Interact** the Cutting Board block with Whale to place the Whale onto the block
+2. **Interact** the block with Fillet Knife to slice the Whale into `Raw Whale Steak`
+
+.
+
+◆ **Whale Burger:**
+Restores 10 hunger bars when eaten
+
+**Recipe:**
+
+<img src="https://github.com/user-attachments/assets/f99786ea-05a0-464c-bcca-165e095aafd2" width="130" height="146">
 
 </details>
 
@@ -275,9 +311,7 @@ The component that grants the fishing with ability
 
 - **Nether Star Hook:**
 
-<img src="https://github.com/user-attachments/assets/452998a8-f1ae-4ae4-a325-c7f8bd93d759" width="130" height="146">
-
-**Recipe**: Combine `Golden Hook with Nether Star`
+<img src="https://github.com/user-attachments/assets/4a329c18-7eb3-4fe0-b8fb-51e83caafe45" width="217" height="101">
 
 **Abilities**: Catches two items instead of one, Increases the chance to get rarer or treasure items & Fastens the duration to catch item
 
@@ -328,6 +362,9 @@ This block comes with variants based on the materials used by the hooks added by
 </details>
 
 **How to use the Fish Trap:**
-1. Place the block in water that surround the block horizontally
-2. Interact the block with bait (Baits are Worm/Minnow/Leech)
-3. Wait for 17-25 seconds until the block catch item
+1. Place the block in water that surrounds all the 4 sides of the block horizontally
+2. Interact the block with one of the baits. `Baits are Worm/Minnow/Leech`
+3. Wait for `17-25` seconds until the block catch item
+
+**Note:**
+- Fish Trap has a small chance to break and stop catching items, `fix it by interacting the block with the baits again`
