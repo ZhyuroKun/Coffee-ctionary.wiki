@@ -147,31 +147,30 @@ Restores `10` hunger bars when eaten
 
 This type of tool is used for (Requires [Cutting Board]()) _slicing_ fish into Fish Fillet. It can be crafted from **Wooden to Diamond**
 
-<img src="https://github.com/user-attachments/assets/15fa5144-339f-48a5-8cf1-638d8c8268a0" width="180" height="145">
+<img src="https://github.com/user-attachments/assets/15fa5144-339f-48a5-8cf1-638d8c8268a0" width="105" height="100">
 
 **Recipe:**
 
-<img src="https://github.com/user-attachments/assets/a56ddad0-783e-4740-b1c7-927d02bd5698" width="350" height="85">
+<img src="https://github.com/user-attachments/assets/a56ddad0-783e-4740-b1c7-927d02bd5698" width="130" height="146">
 
 .
 
 ### Cutting Board:
 
-This type of tool is used for (Requires [Fillet Knives]()) _slicing_ fish into Fish Fillet
+This type of tool is used for (Requires [Fillet Knives](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Azureculture#fillet-knives)) _slicing_ fish into Fish Fillet
 
-![image](https://github.com/user-attachments/assets/4dd6ac74-7b6a-4a0a-aac9-bfa1ced0bf96)
+<img src="https://github.com/user-attachments/assets/4dd6ac74-7b6a-4a0a-aac9-bfa1ced0bf96" width="350" height="158">
 
 **Recipe:**
 
-![image](https://github.com/user-attachments/assets/aaef31d0-9e6b-4e80-9733-2e8b8311ed2d)
+<img src="https://github.com/user-attachments/assets/aaef31d0-9e6b-4e80-9733-2e8b8311ed2d" width="217" height="101">
 
 **How to use the Cutting Board:**
-1. Interact the block with the fish that you want to be _sliced_
-2. Interact the block with [Fillet Knives]() to _slice_ the fish into **Fish Fillet**
+1. **Interact** the block with fish to place the fish onto the block
+2. **Interact** the block with [Fillet Knives](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Azureculture#fillet-knives) to _slice_ the fish into `Raw Fish Fillet`
 
 **Note:**
 - Leather Armor can be _sliced_ into **Leather**
-
 
 </details>
 
