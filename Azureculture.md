@@ -55,6 +55,9 @@ These are the fish added by the addon along with their **biomes & chances** to b
 - **13%** Brown Shrooma
 - **13%** Red Shrooma
 
+**Note:**
+- Every **Edible Raw** Fish can be used for `Taming & Healing` Ocelot & Cat
+
 </details>
 
 ## Fish (Mob):
@@ -75,10 +78,9 @@ Foods for the fishermen!
 
 <details>
 <summary>[Expand]</summary>
-.
 
-◆ **Fish Fillet:**
-(Cooked) Restores 1.5 hunger points when eaten
+### Fish Fillet:
+(Cooked) Restores `1.5` hunger points when eaten
 
 <img src="https://github.com/user-attachments/assets/4693a9fc-4d37-4d10-87e4-33aff72a8a17" width="111" height="103">
 
@@ -92,8 +94,8 @@ Foods for the fishermen!
 
 .
 
-◆ **Sushi:**
-Restores 4 hunger points when eaten
+### Sushi:
+Restores `4` hunger points when eaten
 
 **Recipe:**
 
@@ -101,8 +103,8 @@ Restores 4 hunger points when eaten
 
 .
 
-◆ **Turtle Soup:**
-Restores 8 hunger points when eaten
+### Turtle Soup:
+Restores `8` hunger points when eaten
 
 **Recipe:**
 
@@ -114,8 +116,8 @@ Restores 8 hunger points when eaten
 
 .
 
-◆ **Whale Steak:**
-(Cooked) Restores 5 hunger bars when eaten
+### Whale Steak:
+(Cooked) Restores `5` hunger bars when eaten
 
 <img src="https://github.com/user-attachments/assets/95b4360d-f501-4820-93f4-fc206c93de1b" width="125" height="115">
 
@@ -125,8 +127,8 @@ Restores 8 hunger points when eaten
 
 .
 
-◆ **Whale Burger:**
-Restores 10 hunger bars when eaten
+### Whale Burger:
+Restores `10` hunger bars when eaten
 
 **Recipe:**
 
@@ -135,6 +137,107 @@ Restores 10 hunger bars when eaten
 </details>
 
 ***
+
+## Tools:
+
+<details>
+<summary>[Expand]</summary>
+
+### Fillet Knives:
+
+This type of tool is used for (Requires [Cutting Board]()) _slicing_ fish into Fish Fillet. It can be crafted from **Wooden to Diamond**
+
+<img src="https://github.com/user-attachments/assets/15fa5144-339f-48a5-8cf1-638d8c8268a0" width="180" height="145">
+
+**Recipe:**
+
+<img src="https://github.com/user-attachments/assets/a56ddad0-783e-4740-b1c7-927d02bd5698" width="350" height="85">
+
+.
+
+### Cutting Board:
+
+This type of tool is used for (Requires [Fillet Knives]()) _slicing_ fish into Fish Fillet
+
+![image](https://github.com/user-attachments/assets/4dd6ac74-7b6a-4a0a-aac9-bfa1ced0bf96)
+
+**Recipe:**
+
+![image](https://github.com/user-attachments/assets/aaef31d0-9e6b-4e80-9733-2e8b8311ed2d)
+
+**How to use the Cutting Board:**
+1. Interact the block with the fish that you want to be _sliced_
+2. Interact the block with [Fillet Knives]() to _slice_ the fish into **Fish Fillet**
+
+**Note:**
+- Leather Armor can be _sliced_ into **Leather**
+
+
+</details>
+
+***
+
+## Junk:
+
+<details>
+<summary>[Expand]</summary>
+
+### Box:
+
+<img src="https://github.com/user-attachments/assets/e96ae62f-f2ec-4a7b-87be-250bdeb3eaab" width="180" height="145">
+
+It has `15%` chance to be cathed. **Interact** the item to unlock the box & get the loots inside it. These are the loots:
+
+<img src="https://github.com/user-attachments/assets/35c362cc-4cbd-4a19-ac81-cf085c0fb12f" width="350" height="85">
+
+</details>
+
+***
+
+## Treasures:
+Special items to catch!
+
+<details>
+<summary>[Expand]</summary>
+
+### Goldfish:
+
+<img src="https://github.com/user-attachments/assets/f233164f-b5bc-4c32-a91c-bcb5b187c415" width="125" height="125">
+
+It has `12%` chance to be cathed. Aside from being a treasure fishing loot, it can be crafted into a **Gold Nugget**
+
+.
+
+### Message in a Bottle:
+
+<img src="https://github.com/user-attachments/assets/06a6b152-90cd-4f12-9f82-62a22425ba69" width="85" height="125">
+
+It has `8%` chance to be catched. **Interact** the item to break the glass bottle & read the bottled message
+
+.
+
+### Lockbox:
+
+<img src="https://github.com/user-attachments/assets/71759cb6-e053-4a8b-b74d-62032eed25d3" width="180" height="145">
+
+It has `12%` chance to be catched. **Interact** the item to unlock the box & get the loots inside it. These are the loots:
+
+<img src="https://github.com/user-attachments/assets/50e45e5d-1f03-4825-a309-819a96a2b26d" width="293" height="38">
+
+.
+
+### Treasure Chest:
+
+<img src="https://github.com/user-attachments/assets/2e056af2-4c9b-4cbe-b4bc-5fe646bf5e7a" width="180" height="145">
+
+It has `8%` chance to be catched. **Interact** the item to open the chest & get the loots inside it. These are the loots:
+
+<img src="https://github.com/user-attachments/assets/a9133c0a-04a5-4f98-a503-6831258c1f69" width="162" height="38">
+
+</details>
+
+***
+
 
 ## Neptunium:
 <img src="https://github.com/user-attachments/assets/5ad4d72e-7772-4b7b-8983-059a0aa1fbb9" width="120" height="90">
@@ -148,7 +251,7 @@ A new equipment tier added by this addon that can be crafted with **Neptunium In
 
 <img src="https://github.com/user-attachments/assets/de67764f-bb15-4c6a-b1ba-c6d307b1b50c" width="148" height="165">
 
-Precisely, fishing a block named **Neptune's Bounty**. When the block mined, it will drop either `1-4 Neptunium Ingot or 1 Neptunium Equipment`
+Precisely, fishing a block named **Neptune's Bounty** (It has `2%` chance to be catched). When the block mined, it will drop either `1-4 Neptunium Ingot or 1 Neptunium Equipment`
 
 .
 
@@ -265,6 +368,7 @@ You will need each one of these to craft a fishing rod
 
 <details>
 <summary>[Expand]</summary>
+.
 
 **Fishing Rod Template:**
 
@@ -284,7 +388,7 @@ You will need each one of these to craft a fishing rod
 
 .
 
-**Hooks:**
+### **Hooks:**
 
 The component that grants the fishing with ability
 
@@ -338,6 +442,7 @@ This block comes with variants based on the materials used by the hooks added by
 
 <details>
 <summary>[Expand]</summary>
+.
 
 - **Wooden Fish Trap:**
 <img src="https://github.com/user-attachments/assets/07284c57-1484-48b4-a3d7-df63774593dc" width="130" height="146">
