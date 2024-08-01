@@ -420,6 +420,13 @@ The component that grants the fishing with ability
 
 **Note**: This hook can only be attached to **Neptunium Fishing Rod**
 
+.
+
+### How to change the hook:
+It's "possible", _but not on fishing rods that are already crafted_
+
+**Explanation**: It's written as "possible" because when crafting the fishing rod, the recipe on the crafting grid only shows one of the available hook. So `it's possible to change the hook that's shown by the recipe with the other hooks` **before** crafting the fishing rod & not after crafting the fishing rod
+
 </details>
 
 ***
