@@ -476,4 +476,12 @@ This block comes with variants based on the materials used by the hooks added by
 3. Wait for `17-25` seconds until the block catch item
 
 **Note:**
-- Fish Trap has a small chance to break and stop catching items, `fix it by interacting the block with the baits again`
+- Fish Trap has a small chance to break and stop catching items, `Fix it by interacting the block with the baits again`
+
+.
+
+### Fisherman Villages Trades:
+
+<img src="https://github.com/user-attachments/assets/a7c42361-130a-4880-b800-dce42fea474a" width="350" height="622">
+
+Several blocks & items has been added into the trades, such as [fish](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Azureculture#fish-item), [fishing rod parts](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Azureculture#fishing-rod-components) & [fish trap](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Azureculture#fish-trap)
