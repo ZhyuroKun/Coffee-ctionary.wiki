@@ -22,15 +22,20 @@
 ***
 
 - Azureculture
-  - Fish
-  - Foods
-  - Neptunium
-  - Tackle Box:
-    - Fishing Rod Parts
+  - [Fish](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Azureculture#fish-item)
+  - [Foods](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Azureculture#foods)
+  - [Tools](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Azureculture#tools)
+  - [Junk](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Azureculture#junk)
+  - [Treasures](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Azureculture#treasures)
+  - [Neptunium](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Azureculture#neptunium)
+  - Fishing Equipment:
+    - [Tackle Box](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Azureculture#tackle-box)
+    - [Fishing Rod Parts](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Azureculture#fishing-rod-components)
+    - [How to change the hook](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Azureculture#how-to-change-the-hook)
   - Miscellaneous:
-    - Worm Farm
-    - Fish Trap
-    - Fisherman Trades
+    - [Worm Farm](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Azureculture#worm-farm)
+    - [Fish Trap](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Azureculture#fish-trap)
+    - [Fisherman Villager Trades](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Azureculture#fisherman-villager-trades)
 ***
 
 - Better Weaponry:
