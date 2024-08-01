@@ -482,6 +482,6 @@ This block comes with variants based on the materials used by the hooks added by
 
 ### Fisherman Villages Trades:
 
-<img src="https://github.com/user-attachments/assets/a7c42361-130a-4880-b800-dce42fea474a" width="350" height="622">
+<img src="https://github.com/user-attachments/assets/a7c42361-130a-4880-b800-dce42fea474a" width="175" height="311">
 
 Several blocks & items has been added into the trades, such as [fish](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Azureculture#fish-item), [fishing rod parts](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Azureculture#fishing-rod-components) & [fish trap](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Azureculture#fish-trap)
