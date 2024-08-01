@@ -480,7 +480,7 @@ This block comes with variants based on the materials used by the hooks added by
 
 .
 
-### Fisherman Villagers Trades:
+### Fisherman Villager Trades:
 
 <img src="https://github.com/user-attachments/assets/a7c42361-130a-4880-b800-dce42fea474a" width="175" height="311">
 
