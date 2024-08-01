@@ -59,7 +59,7 @@ These are the weapons added by the addon
 
 - Same durability but Higher damage than it's sword counterpart
 - Attack Delay: `1 Second`
-- Enchantable with `Educacation, Fling & Vampirism`
+- Enchantable with `Education, Fling & Vampirism`
 
 ### Rapier:
 
@@ -99,3 +99,19 @@ These are the weapons added by the addon
 - It's attack does _Sweep Attack_ which deals `100%` of it's base damage
 
 </details>
+
+***
+
+## Copper Tier:
+
+New tier of equipment which is better than chainmail/stone equipment but worse than iron equipment
+
+### Copper Plate:
+
+<img src="https://github.com/user-attachments/assets/a23cbaa1-927d-475e-8f81-80e486cbf001" width="350" height="115">
+
+Used for crafting the copper equipment
+
+### Copper Equipment:
+
+<img src="https://github.com/user-attachments/assets/887e03e9-fec0-4491-b020-27552f04d837" width="350" height="152">
