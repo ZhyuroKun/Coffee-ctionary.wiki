@@ -5,25 +5,40 @@ These are the weapons added by the addon
 <summary>[Expand]</summary>
 
 ### Club:
+
+<img src="https://github.com/user-attachments/assets/db092c80-3916-482a-89cb-6c568c38e408" width="125" height="77">
+
 - Damage: `+4`
 - Durability: `45`
 - Inflicts Nausea II `0:10` on hit
 - Add `1` Iron Ingot to stude it & increase it's damage points to `+6`
 
 ### Dagger:
-- Lower damage, _Half_ the durability & crafting cost of it's sword counterpart
+
+<img src="https://github.com/user-attachments/assets/3a811caa-f471-45a1-a3f5-0674d35511b5" width="125" height="77">
+
+- Lower damage & _Half_ the durability of it's sword counterpart
 
 ### Nunchaku:
-- Same damage, durability & crafting cost as it's sword counterpart
+
+<img src="https://github.com/user-attachments/assets/c003c3b5-7200-45e0-9a3b-5ffb596bbb93" width="215" height="100">
+
+- Same damage & durability as it's sword counterpart
 - `25%` chance to increase the damage of the next attack by `+3` on hit
 
 ### Battle Axe:
-- _Double_ the damage, durability & crafting cost of it's axe counterpart
+
+<img src="https://github.com/user-attachments/assets/ecca8566-bbd1-4dbc-9349-09c2d8c5f219" width="215" height="100">
+
+- _Double_ the damage & durability of it's axe counterpart
 - Attack Delay: `2 Seconds`
 - `25%` chance to delay enemy's attack for `3 Seconds`
 
 ### Battle Hammer:
-- High damage, durability & crafting cost
+
+<img src="https://github.com/user-attachments/assets/b316b736-fe1d-4ff9-8bc6-d73cbab6233e" width="215" height="100">
+
+- High damage & durability
 - Attack Delay: `2 Seconds`
 - _Double_ the knockback strength on hit
 - Inflicts Nausea II `0:10` on hit
@@ -31,34 +46,55 @@ These are the weapons added by the addon
 - **Interact** the weapon to do _Slam Attack_ `which will smash the ground, then knockback & stun the enemies around`
 
 ### Longsword:
-- Higher damage, durability & crafting cost than it's sword counterpart
+
+<img src="https://github.com/user-attachments/assets/d35da450-1a63-45a2-a191-5fbf9e1bdb88" width="215" height="100">
+
+- Higher damage & durability than it's sword counterpart
 - Attack Delay: `1 Second`
 - It's attack does _Sweep Attack_ which deals `25%` of it's base damage
 
 ### Katana:
-- Same durability & crafting cost but Higher damage than it's sword counterpart
+
+<img src="https://github.com/user-attachments/assets/5d9a547b-6c40-49cf-952d-1abffc94b692" width="215" height="100">
+
+- Same durability but Higher damage than it's sword counterpart
 - Attack Delay: `1 Second`
 - Enchantable with `Educacation, Fling & Vampirism`
 
 ### Rapier:
-- Double the crafting cost, Same durability but Lower damage than it's sword counterpart
+
+<img src="https://github.com/user-attachments/assets/da8c9866-6d26-4601-9537-b00c7d0c8f04" width="215" height="100">
+
+- Same durability but Lower damage than it's sword counterpart
 - Holding the weapon reduces incoming damage by `20%`
 
 ### Sabre:
-- Higher crafting cost, Same durability but Lower damage than it's sword counterpart
+
+<img src="https://github.com/user-attachments/assets/4ca5b431-03f9-4df0-9bcc-7b3d4a4e55b8" width="215" height="100">
+
+- Same durability but Lower damage than it's sword counterpart
 - It's attack does _Sweep Attack_ which deals `25%` of it's base damage
 
 ### Bo:
-- Same durability & crafting cost but Lower damage than it's sword counterpart
+
+<img src="https://github.com/user-attachments/assets/ddea27bd-8917-49c3-8ada-4ee604854005" width="215" height="100">
+
+- Same durability but Lower damage than it's sword counterpart
 - It's attack does _Sweep Attack_ which deals `50%` of it's base damage
 
 ### Fauchard:
-- Higher crafting cost but Same damage & durability than it's sword counterpart
+
+<img src="https://github.com/user-attachments/assets/fe535185-0b7b-487c-bd2d-41e0764a222e" width="215" height="100">
+
+- Same damage & durability as it's sword counterpart
 - Attack Delay: `1 Second`
 - It's attack does _Sweep Attack_ which deals `50%` of it's base damage
 
 ### Claymore:
-- High damage, durability & crafting cost
+
+<img src="https://github.com/user-attachments/assets/2ab4c730-cb46-44e8-9094-0e747533d9fe" width="215" height="100">
+
+- High damage & durability
 - Attack Delay: `2 Seconds`
 - It's attack does _Sweep Attack_ which deals `100%` of it's base damage
 
