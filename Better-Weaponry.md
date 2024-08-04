@@ -142,9 +142,9 @@ Used for crafting the copper equipment
 
 ***
 
-## Enchantments:
+## Potions:
 
-These are the enchantments added by the addon
+These are the potions added by the addon
 
 <details>
 <summary>[Expand]</summary>
