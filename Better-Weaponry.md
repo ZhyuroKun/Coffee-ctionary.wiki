@@ -75,6 +75,14 @@ These are the weapons added by the addon
 - Same durability but Lower damage than it's sword counterpart
 - It's attack does _Sweep Attack_ which deals `25%` of it's base damage
 
+***
+
+### Pole:
+
+<img src="https://github.com/user-attachments/assets/14fd0296-e9ed-43f5-90dc-c850e5689bb1" width="215" height="100">
+
+Used for crafting the Bo, Fauchard & Claymore
+
 ### Bo:
 
 <img src="https://github.com/user-attachments/assets/ddea27bd-8917-49c3-8ada-4ee604854005" width="215" height="100">
@@ -98,6 +106,22 @@ These are the weapons added by the addon
 - Attack Delay: `2 Seconds`
 - It's attack does _Sweep Attack_ which deals `100%` of it's base damage
 
+***
+
+### Explosive Charge:
+
+<img src="https://github.com/user-attachments/assets/847d7ba5-1410-4a70-820c-db9feb899ed2" width="215" height="100">
+
+Used for crafting the TNT & Dynamite
+
+Can also be found in `Buried Treasure & Shipwreck`
+
+### Dynamite:
+
+<img src="https://github.com/user-attachments/assets/807bb09f-e56d-461c-8e20-7726a3105509" width="215" height="100">
+
+Weaker than TNT, but it's the throwable version of it
+
 </details>
 
 ***
@@ -108,10 +132,23 @@ New tier of equipment which is better than chainmail/stone equipment but worse t
 
 ### Copper Plate:
 
-<img src="https://github.com/user-attachments/assets/a23cbaa1-927d-475e-8f81-80e486cbf001" width="350" height="115">
+<img src="https://github.com/user-attachments/assets/220f4261-b570-40bd-85f9-4ad73319b2da" width="128" height="78">
 
 Used for crafting the copper equipment
 
 ### Copper Equipment:
 
 <img src="https://github.com/user-attachments/assets/887e03e9-fec0-4491-b020-27552f04d837" width="350" height="152">
+
+***
+
+## Enchantments:
+
+These are the enchantments added by the addon
+
+<details>
+<summary>[Expand]</summary>
+
+Hello World
+
+</details>
