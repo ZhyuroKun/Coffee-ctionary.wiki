@@ -152,3 +152,16 @@ These are the enchantments added by the addon
 Hello World
 
 </details>
+
+***
+
+## Enchantments:
+
+These are the enchantments added by the addon
+
+<details>
+<summary>[Expand]</summary>
+
+Hello World
+
+</details>
