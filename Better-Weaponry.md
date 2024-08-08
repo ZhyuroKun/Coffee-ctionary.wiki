@@ -149,7 +149,37 @@ These are the potions added by the addon
 <details>
 <summary>[Expand]</summary>
 
-Hello World
+### Milky Potion:
+
+<img src="https://github.com/user-attachments/assets/ec150c3c-8952-485d-b8c9-e77cf4b10aed" width="215" height="100">
+
+Clears any potion effects
+
+**Note:** Can also be obtained by Milking Cow using Glass Bottle
+
+### Cure Potion:
+
+<img src="https://github.com/user-attachments/assets/0783f8c8-8f0d-44eb-bfc2-7e32464d5c2d" width="175" height="121">
+
+Clears bad potion effects
+
+### Dispel Potion:
+
+<img src="https://github.com/user-attachments/assets/fb60f911-6189-4198-b53e-0929068ad506" width="175" height="121">
+
+Clears good potion effects
+
+### Blindness Potion:
+
+<img src="https://github.com/user-attachments/assets/b1c50cb8-b080-4638-a3e1-ffa1aec89e22" width="175" height="121">
+
+Inflicts blindness effect
+
+### Ender Warp Potion:
+
+<img src="https://github.com/user-attachments/assets/86cda49b-8870-4f06-a152-6d98a084d8cf" width="175" height="121">
+
+Teleports to random locations
 
 </details>
 
