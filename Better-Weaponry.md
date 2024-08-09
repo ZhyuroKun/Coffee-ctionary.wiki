@@ -43,7 +43,7 @@ These are the weapons added by the addon
 - _Double_ the knockback strength on hit
 - Inflicts Nausea II `0:10` on hit
 - `25%` chance to stun the enemy's movement for `3 Seconds`
-- **Interact** the weapon to do _Slam Attack_ `which will smash the ground, then knockback & stun the enemies around`
+- **Interact** the weapon to do _Slam Attack_ `which will smash the ground, then knockback & damage the enemies around`
 
 ### Longsword:
 
@@ -192,6 +192,32 @@ These are the enchantments added by the addon
 <details>
 <summary>[Expand]</summary>
 
-Hello World
+| Enchantment Name | Enchantment Effect | Enchantment Levels | Enchantable Equipment | Combinable Enchantments (Non-Vanilla Enchantments |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Vampirism | Restores the holder's health points on hit | I | Sword & Katana | Education & Fling |
+| Education | Multiples the nearby experience orbs on hit| I | Sword & Katana | Vampirism & Fling |
+| Fling | Inflicts Levitation XI `0:01` on hit | I | Sword & Katana | Vampirism & Education |
+| Penetration | Attack damage points ignores the target armor's defense point | I | Sword & Katana | N/A |
+| Atomic Deconstructor | `1%` chance to instant kill the target | I | Sword & Katana | N/A |
+| Envenomed | Inflicts Poison II `0:10` (If the target is not Undead/Spiders) / Wither II `0:10` (If the target is not Wither Skeleton) on hit | I | Sword & Katana | N/A |
+| Freezing | Inflicts Slowness III `0:05` on hit | I | Sword & Katana | N/A |
+| Purging | `25%` chance to clear `1` of the target's potion effect on hit | I | Sword & Katana | N/A |
+| Science | `25%` chance to deal explosive attack | I | Sword & Katana | N/A |
+| Asssasinate | Adds Stab Attack (Interact to teleport to behind the nearby target, grant Slowness I `0:02` & grant Strength I `0:01`) | I-III | Dagger | N/A |
+| Bash | Increases the chance to stun the target with Basic Attack | I-III | Battle Hammer | N/A |
+| Combo | Increases the chance to increase the damage of the next attack | I-III | Nunchaku | N/A |
+| Disarm | Increases the chance to delay enemy's attack | I-III | Battle Axe | N/A |
+| Swifter | Decreases the attack delay by `1` second | I | Battle Axe, Battle Hammer, Longsword, Katana, Fauchard & Claymore | N/A |
+| Versatility | Allows axe to collect stone blocks/Allows pickaxe to collect wooden blocks | I | Axe & Pickaxe | N/A |
+| Smelting | Smelts Iron Ore/Gold Ore/Ancient Debris blocks into Iron Ingot/Gold Ingot/Netherite Scrap when mined | I | Pickaxe | Versatility |
+| Diamonds Everywhere | `15%` chance to drop `1-2` Diamonds when mining Coal/Iron/Gold/Emerald Ore | I | Pickaxe | Versatility |
+| Tunneling | Breaks 4 blocks in cross shape (Level I) / Breaks 9 blocks in 3x3 shape (Level II) | I-II | Pickaxe & Shovel | N/A |
+| Reinforced | Increases the attack damage points | I | Pickaxe & Shovel | N/A |
+| Jagged Rake | Significantly increases the attack damage points | I | Hoe | Plowing |
+| Plowing | Tills 9 blocks in 3x3 shape | I | Hoe | Jagged Rake |
+| Agility | Increases the wearer's movement speed | I-II | Leggings | N/A |
+| Vitality | Restores the wearer's health points | I | Chestplate | N/A |
+| High Jump | Increases the wearer's jump height| I | Boots | Light Weight |
+| Light Weight | Grants Slow Falling effect when falling | I | Boots | High Jump |
 
 </details>
