@@ -187,7 +187,7 @@ Teleports to random locations
 
 ## Enchantments:
 
-### Enchantment Book## s:
+### Enchantment Books:
 
 These are the enchantments added by the addon
 
@@ -226,8 +226,8 @@ These are the enchantments added by the addon
 
 .
 
-### How to obtain these enchantments?
-These enchantmets can be obtained from:
+### How to obtain the enchantments?
+The enchantmets can be obtained from:
 - Structures (The ones where Vanilla Enchantments can be found)
 - Fishing loots
 - Librarian Villager trades
@@ -245,7 +245,7 @@ Used for enchanting the enchantment added by the addon. Can be obtained from:
 
 .
 
-### How to enchant these enchantments?
+### How to enchant the enchantments?
 
 On the recipe menu grids, put these items:
 - 1 Equipment (That you wants to enchant the enchantment on)
@@ -261,4 +261,4 @@ On the recipe menu grids, put these items:
 .
 
 **Note:**
-- These enchantmets can only be enchanted on Iron/Diamond/Netherite equipments
+- The enchantmets can only be enchanted on Iron/Diamond/Netherite equipments
