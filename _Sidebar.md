@@ -39,12 +39,12 @@
 ***
 
 - Better Weaponry:
-  - Weapons
+  - [Weapons](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Better-Weaponry#weapons)
+  - [Copper Tier](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Better-Weaponry#copper-tier)
+  - [Potions](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Better-Weaponry#potions)
   - Enchantments:
-    - Enchantment Books
-    - Cube O' Enchanting
-  - Potions
-  - Miscellaneous:
-    - Copper Equipment Tier
-    - Dynamite
+    - [Enchantment Books](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Better-Weaponry#enchantment-books)
+    - [How to obtain the enchantments](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Better-Weaponry#how-to-obtain-the-enchantments)
+    - [Cube o' Enchanting](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Better-Weaponry#cube-o-enchanting)
+    - [How to enchant the enchantments](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Better-Weaponry#how-to-enchant-the-enchantments)
 ***
