@@ -221,3 +221,37 @@ These are the enchantments added by the addon
 | Light Weight | Grants Slow Falling effect when falling | I | Boots | High Jump |
 
 </details>
+
+.
+
+### How to obtain these enchantments?
+These enchantmets can be obtained from:
+- Structures (The ones where Vanilla Enchantments can be found)
+- Fishing loots
+- Librarian Villager trades
+
+.
+
+### Cube O' Enchanting
+
+<img src="https://github.com/user-attachments/assets/9c222dd5-5558-4f1a-857c-8e4ca6016ea1" width="175" height="70">
+
+Used for enchanting the enchantment added by the addon. Can be obtained from:
+- Structures (The ones where Vanilla Enchantments can be found)
+- Fishing loots
+- Raiders trades
+
+.
+
+### How to enchant these enchantments?
+
+On the recipe menu grids, put these items:
+- 1 Equipment (That you wants to enchant the enchantment on)
+- 1 [Cube o' Enchanting](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Better-Weaponry/_edit#cube-o-enchanting)
+- 1 Enchatment Book (The one added by the addon)
+
+**Example:**
+<img src="https://github.com/user-attachments/assets/0a4c60b9-bd0d-439a-8e60-531fea0a5a73" width="128" height="78">
+
+**Note:**
+- These enchantmets can only be enchanted on Iron/Diamond/Netherite equipments
