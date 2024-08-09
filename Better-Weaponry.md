@@ -251,7 +251,10 @@ On the recipe menu grids, put these items:
 - 1 Enchatment Book (The one added by the addon)
 
 **Example:**
+
 <img src="https://github.com/user-attachments/assets/0a4c60b9-bd0d-439a-8e60-531fea0a5a73" width="128" height="78">
+
+.
 
 **Note:**
 - These enchantmets can only be enchanted on Iron/Diamond/Netherite equipments
