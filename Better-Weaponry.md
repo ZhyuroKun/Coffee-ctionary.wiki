@@ -187,6 +187,8 @@ Teleports to random locations
 
 ## Enchantments:
 
+### Enchantment Book## s:
+
 These are the enchantments added by the addon
 
 <details>
