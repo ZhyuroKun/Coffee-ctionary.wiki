@@ -52,7 +52,8 @@
 
 - Bunch O' Nature:
   - [World Generations](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Bunch-O'-Nature#world-generations)
-  - [Additional Feature](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Bunch-O'-Nature#additional-feature)
+  - Additional Feature:
+    - [Mob Spawns](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Bunch-O'-Nature#mob-spawns)
 ***
 
 - Night Siege:
