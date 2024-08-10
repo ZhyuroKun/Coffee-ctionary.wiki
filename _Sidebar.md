@@ -65,8 +65,9 @@
 ***
 
 - Mounts Whistle:
-  - Blank
-  - Blank
+  - [Whistle](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Mounts-Whistle#whistle)
+    - [How to use the Whistle](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Mounts-Whistle#how-to-use-the-whistle)
+  - [Additional Feature](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Mounts-Whistle#additional-feature)
 ***
 
 - Arduous:
