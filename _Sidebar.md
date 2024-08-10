@@ -48,3 +48,9 @@
     - [Cube o' Enchanting](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Better-Weaponry#cube-o-enchanting)
     - [How to enchant the enchantments](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Better-Weaponry#how-to-enchant-the-enchantments)
 ***
+
+- Arduous:
+  - [Rewritten Mechanics](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Arduous#in-game-configuration-commands)
+  - [Healing Items](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Arduous#healing-items)
+  - [Additional Hearts](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Arduous#additional-hearts)
+  - [In-Game Configuration Commands](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Arduous#in-game-configuration-commands)
