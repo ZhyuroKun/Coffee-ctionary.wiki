@@ -99,7 +99,7 @@ Restores `4` hunger points when eaten
 
 **Recipe:**
 
-<img src="https://github.com/user-attachments/assets/95cd8b95-0a22-4546-9ac6-1b9ea7b0ec50" width="130" height="77">
+<img src="https://github.com/user-attachments/assets/0417eb30-7922-4f5e-8e19-2168d2b3928d" width="130" height="77">
 
 .
 
@@ -414,7 +414,7 @@ The component that grants the fishing with ability
 
 - **Nether Star Hook:**
 
-<img src="https://github.com/user-attachments/assets/4a329c18-7eb3-4fe0-b8fb-51e83caafe45" width="217" height="101">
+<img src="https://github.com/user-attachments/assets/feb3a7bf-50e8-453f-862f-d3f911a9d051" width="217" height="101">
 
 **Abilities**: Catches two items instead of one, Increases the chance to get rarer or treasure items & Fastens the duration to catch item
 
