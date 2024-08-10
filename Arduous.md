@@ -83,6 +83,22 @@ Durability: `64`
 
 Durability: `128`
 
+.
+
+### Moprhine:
+
+<img src="https://github.com/user-attachments/assets/67e315eb-ea38-4257-88b5-15bb0c8031ab" width="125" height="77">
+
+Clears Mining Fatigue, Nausea, Poison, Slowness, Weakness & Wither on consume
+
+.
+
+### Heart Pad:
+
+<img src="https://github.com/user-attachments/assets/50e2b946-9a34-4eab-a592-6084c715e457" width="215" height="100">
+
+Regenerates the player's health bar points who stands on it
+
 ***
 
 ## Additional Hearts:
@@ -108,24 +124,6 @@ Used for crafting the Heart Crystal. Can be obtained by mining the Heart Shard O
 <img src="https://github.com/user-attachments/assets/3e507265-de6e-478b-b07e-17413b148400" width="215" height="100">
 
 Used for adding `2` additional hearts to the base hearts. Can only be used `10x` times
-
-***
-
-## Miscellaneous Features:
-
-### Moprhine:
-
-<img src="https://github.com/user-attachments/assets/67e315eb-ea38-4257-88b5-15bb0c8031ab" width="125" height="77">
-
-Clears Mining Fatigue, Nausea, Poison, Slowness, Weakness & Wither on consume
-
-.
-
-### Heart Pad:
-
-<img src="https://github.com/user-attachments/assets/50e2b946-9a34-4eab-a592-6084c715e457" width="215" height="100">
-
-Regenerates the health bar points when stepped on
 
 ***
 
