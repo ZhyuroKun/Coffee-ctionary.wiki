@@ -57,8 +57,7 @@
 ***
 
 - Night Siege:
-  - Blank
-  - Blank
+  - [Night Siege Event](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Night-Siege#night-siege-event)
 ***
 
 - Mounts Whistle:
