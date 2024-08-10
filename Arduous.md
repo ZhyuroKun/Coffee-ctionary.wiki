@@ -97,7 +97,7 @@ Rarely generates at `Y: 32 to Y:-32`. Drops `3-6` Heart Shards & `2-5` Experienc
 
 ### Heart Shard:
 
-<img src="https://github.com/user-attachments/assets/3e507265-de6e-478b-b07e-17413b148400" width="215" height="100">
+<img src="https://github.com/user-attachments/assets/e8c93dec-316e-4e15-bd40-04dbb10299be" width="160" height="69">
 
 Used for crafting the Heart Crystal. Can be obtained by mining the Heart Shard Ore
 
@@ -107,7 +107,7 @@ Used for crafting the Heart Crystal. Can be obtained by mining the Heart Shard O
 
 <img src="https://github.com/user-attachments/assets/3e507265-de6e-478b-b07e-17413b148400" width="215" height="100">
 
-Used for increasing the base health bar points. Can only be used `10x` times
+Used for adding `2` additional hearts to the base hearts. Can only be used `10x` times
 
 ***
 
@@ -126,3 +126,33 @@ Clears Mining Fatigue, Nausea, Poison, Slowness, Weakness & Wither on consume
 <img src="https://github.com/user-attachments/assets/50e2b946-9a34-4eab-a592-6084c715e457" width="215" height="100">
 
 Regenerates the health bar points when stepped on
+
+***
+
+## In-Game Configuration Commands:
+
+These commands can be executed to enable/disable the [Rewritten Mechanics](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Arduous/_edit#rewritten-mechanics)
+
+.
+
+### Unnatural Health -Configuration Commands:
+
+**Enable:** `/tag @s remove natural_regeneration_true`
+
+**Disable:** `/tag @s add natural_regeneration_true`
+
+.
+
+### Conditional Navigation -Configuration Commands:
+
+**Enable:** `/tag @s remove coordinate`
+
+**Disable:** `/tag @s add coordinate`
+
+.
+
+### Randomized Respawn Radius -Configuration Commands:
+
+**Enable:** `/tag @s remove random_respawn_false`
+
+**Disable:** `/tag @s add random_respawn_false`
