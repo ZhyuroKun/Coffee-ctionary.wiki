@@ -1,4 +1,8 @@
 ### Addons:
+
+<details>
+<summary>[Expand]</summary>
+
 - Advanced Fishing BE:
   - [Fish](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Advanced-Fishing#fish)
   - [Blazing Fishing Pole](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Advanced-Fishing#blazing-fishing-pole)
@@ -70,3 +74,5 @@
   - [Healing Items](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Arduous#healing-items)
   - [Additional Hearts](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Arduous#additional-hearts)
   - [In-Game Configuration Commands](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Arduous#in-game-configuration-commands)
+
+</details>
