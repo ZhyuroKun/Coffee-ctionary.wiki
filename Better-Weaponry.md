@@ -261,7 +261,7 @@ On the recipe menu grids, put these items:
 .
 
 **Note:**
-- The enchantmets can only be enchanted on Iron/Diamond/Netherite equipments
+- The enchantmets can only be enchanted on Iron/Diamond/Netherite equipment
 
 ***
 
