@@ -47,6 +47,7 @@
     - [How to obtain the enchantments](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Better-Weaponry#how-to-obtain-the-enchantments)
     - [Cube o' Enchanting](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Better-Weaponry#cube-o-enchanting)
     - [How to enchant the enchantments](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Better-Weaponry#how-to-enchant-the-enchantments)
+  - [Miscellaneous Information](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Better-Weaponry#miscellaneous-information)
 ***
 
 - Arduous:
