@@ -85,7 +85,7 @@ Durability: `128`
 
 ***
 
-## Additional Health Bar:
+## Additional Hearts:
 
 ### Heart Shard Ore:
 
