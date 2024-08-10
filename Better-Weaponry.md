@@ -262,3 +262,19 @@ On the recipe menu grids, put these items:
 
 **Note:**
 - The enchantmets can only be enchanted on Iron/Diamond/Netherite equipments
+
+***
+
+## Miscellaneous Information:
+
+### Rewritten Recipes:
+
+**Crossbow Recipe:**
+
+<img src="https://github.com/user-attachments/assets/547f3205-684d-4f09-a007-1a57f53a7faf" width="215" height="100">
+
+.
+
+**TNT Recipe:**
+
+<img src="https://github.com/user-attachments/assets/4a3ad56d-ab07-4ec6-bf01-315a4bd19268" width="215" height="100">
