@@ -11,7 +11,7 @@ These are the trinkets added by the addon along with their trinket types
 | Bonnet | Allows underwater breathing | Head | Underwater Ruins |
 | Obsidian Skull | Immune to any fire damages | Head | Craftable |
 | Phantom Eye | Enhances visibility in darkness | Head | Phantom |
-| Midnight Skull | Immune to Burning & Enhances visibility in darkness | Head | Craftable |
+| Midnight Skull | Immune to any fire damages & Enhances visibility in darkness | Head | Craftable |
 | Aglet | Increases movement speed by `20%` | Boots | Monster Dungeon, Abandoned Mineshaft & Craftable |
 | Anklet of the Wind | Increases movement speed by `40%` | Boots | Jungle Temple |
 | Dunerider Boots | Increases movement speed by `20%` on Sand blocks | Boots | Desert Temple |
