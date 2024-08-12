@@ -65,9 +65,11 @@ These are the trinkets added by the addon along with their trinket types
 
 ***
 
+## Trinkets Crafting:
+
 ### Tinkerer's Workshop:
 
-<img src="https://github.com/user-attachments/assets/ca4132e6-f541-4edc-9d41-5c7d3f50fdf1" width="350" height="183">
+<img src="https://github.com/user-attachments/assets/39225dc2-ce3b-4ed1-8e78-40b7e89a264c" width="474" height="246">
 
 Used for crafting the craftable trinkets & combining the combination trinkets. Can be obtained from Cleric at master level
 
@@ -139,7 +141,7 @@ Used for crafting the craftable trinkets & combining the combination trinkets. C
 
 ### Sparkling Dust:
 
-<img src="https://github.com/user-attachments/assets/6e2173c0-6fce-41e3-8f43-8c3b451d0a76" width="175" height="65">
+<img src="https://github.com/user-attachments/assets/ca930fba-4f15-4460-b0a4-9a5046c94a80" width="487" height="102">
 
 Several trinkets can be _recycled_ into various amounts of this item using Stonecutter
 
@@ -180,6 +182,40 @@ Several trinkets can be _recycled_ into various amounts of this item using Stone
 
 ### Extractinator:
 
-<img src="https://github.com/user-attachments/assets/922e713a-0c47-4821-b419-945f324bea1a" width="175" height="69">
+<img src="https://github.com/user-attachments/assets/1a4c02eb-60d6-468e-bdbb-841f0a717ad9" width="474" height="246">
 
 Interact the block with Sparkling Dust to convert the Sparkling Dust item into Gold Ingot/Emerald/Lapis Lazuli/Amethyst Shard/Diamond. Can be obtained from Cleric at master level
+
+***
+
+## Additional Features:
+
+### Digging Gloves:
+
+Weak tool, but able to mine any types of block within it's mining level
+
+**Iron Digging Glove:**
+
+<img src="https://github.com/user-attachments/assets/a8534545-8fa6-41a5-b275-ad46e2c37e3a" width="215" height="100">
+
+- **Damage:** `+4`
+- **Durability:** `132`
+- **Mining Level:** Stone
+
+.
+
+**Diamond Digging Glove:**
+
+<img src="https://github.com/user-attachments/assets/f1363858-76c7-42e2-bab3-639182b8fb06" width="215" height="100">
+
+- **Damage:** `+6`
+- **Durability:** `264`
+- **Mining Level:** Iron
+
+.
+
+### Whoopie Cushion
+
+<img src="https://github.com/user-attachments/assets/aedfd52b-0766-4b42-b007-fb24fbc6d83d" width="350" height="138">
+
+_Poot... BLAARP_
