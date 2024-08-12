@@ -25,7 +25,7 @@
     - [Additional Features](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Tartarean-Mobs#additional-features)
 ***
 
-- Azureculture
+- Azureculture:
   - [Fish](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Azureculture#fish-item)
   - [Foods](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Azureculture#foods)
   - [Tools](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Azureculture#tools)
@@ -76,4 +76,16 @@
   - [Additional Hearts](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Arduous#additional-hearts)
   - [In-Game Configuration Commands](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Arduous#in-game-configuration-commands)
 
+***
+
+- Terraria Trinkets:
+  - [Trinkets](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Terraria-Trinkets#trinkets)
+    - [How to equip the trinket](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Terraria-Trinkets#how-to-equip-the-trinkets)
+  - Trinkets Crafting:
+    - [Tinkerer's Workshop](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Terraria-Trinkets#tinkerers-workshop)
+    - [Craftable Trinkets](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Terraria-Trinkets#craftable-trinkets)
+  - Trinkets Recycling:
+    - [Sparkling Dust](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Terraria-Trinkets#sparkling-dust)
+    - [Extractinator](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Terraria-Trinkets#extractinator)
+  - [Additional Features](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Terraria-Trinkets#additional-features)
 </details>
