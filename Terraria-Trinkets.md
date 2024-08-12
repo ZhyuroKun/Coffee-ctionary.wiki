@@ -58,7 +58,7 @@ These are the trinkets added by the addon along with their trinket types
 
 .
 
-### How to equip the Trinkets?
+### How to equip the trinkets?
 
 1. Interact the trinket item to change the mode from "Off" to "On"
 2. Place the trinket item into any inventory slots. And the trinket will grant it's effect
