@@ -265,6 +265,16 @@ On the recipe menu grids, put these items:
 
 ***
 
+### Poison-Tipped Weapons:
+
+Sword & Katana can be tipped with Poison potion, it's attack will inflict Poison `0:08`. The poison-inflicting attack will last for `32` attacks
+
+**How to tip Poison on the weapons:**
+
+<img src="https://github.com/user-attachments/assets/5bafd81c-1f95-4d5d-ac8c-7640eae84b5b" width="248" height="114">
+
+***
+
 ## Miscellaneous Information:
 
 ### Rewritten Recipes:
