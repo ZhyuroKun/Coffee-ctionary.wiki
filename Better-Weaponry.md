@@ -90,7 +90,7 @@ Used for crafting the Bo, Fauchard & Claymore
 - Same durability but Lower damage than it's sword counterpart
 - It's attack does _Sweep Attack_ which deals `50%` of it's base damage
 
-### Fauchard:
+### Glaive:
 
 <img src="https://github.com/user-attachments/assets/fe535185-0b7b-487c-bd2d-41e0764a222e" width="215" height="100">
 
@@ -209,7 +209,7 @@ These are the enchantments added by the addon
 | Bash | Increases the chance to stun the target with Basic Attack | I-III | Battle Hammer | N/A |
 | Combo | Increases the chance to increase the damage of the next attack | I-III | Nunchaku | N/A |
 | Disarm | Increases the chance to delay enemy's attack | I-III | Battle Axe | N/A |
-| Swifter | Decreases the attack delay by `1` second | I | Battle Axe, Battle Hammer, Longsword, Katana, Fauchard & Claymore | N/A |
+| Swifter | Decreases the attack delay by `1` second | I | Battle Axe, Battle Hammer, Longsword, Katana, Glaive & Claymore | N/A |
 | Versatility | Allows axe to collect stone blocks/Allows pickaxe to collect wooden blocks | I | Axe & Pickaxe | N/A |
 | Smelting | Smelts Iron Ore/Gold Ore/Ancient Debris blocks into Iron Ingot/Gold Ingot/Netherite Scrap when mined | I | Pickaxe | Versatility |
 | Diamonds Everywhere | `15%` chance to drop `1-2` Diamonds when mining Coal/Iron/Gold/Emerald Ore | I | Pickaxe | Versatility |
