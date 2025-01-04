@@ -249,7 +249,7 @@ Used for enchanting the enchantment added by the addon. Can be obtained from:
 
 On the recipe menu grids, put these items:
 - 1 Equipment (That you wants to enchant the enchantment on)
-- 1 [Cube o' Enchanting](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Better-Weaponry/_edit#cube-o-enchanting)
+- 1 [Cube o' Enchanting](https://github.com/ZhyuroKun/Coffee-ctionary/wiki/Better-Weaponry#cube-o-enchanting)
 - 1 Enchatment Book (The one added by the addon)
 
 .
